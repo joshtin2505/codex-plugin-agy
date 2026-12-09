@@ -1,0 +1,12 @@
+{
+  "name": "codex",
+  "displayName": "Codex Companion",
+  "version": "1.0.0",
+  "description": "Use OpenAI Codex from inside Antigravity for code reviews, adversarial design reviews, task rescue delegation, background job management, and optional stop-time review gates.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a Codex code review on my current changes",
+    "Run an adversarial Codex review challenging my architecture and edge cases",
+    "Ask Codex to investigate and fix the failing test"
+  ]
+}
