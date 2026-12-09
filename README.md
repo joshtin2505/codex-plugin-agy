@@ -33,18 +33,18 @@ Clone directly into your Antigravity global plugins directory:
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/<your-username>/codex-plugin-agy.git ~/.gemini/config/plugins/codex
+git clone https://github.com/joshtin2505/codex-plugin-agy.git ~/.gemini/config/plugins/codex
 ```
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/<your-username>/codex-plugin-agy.git "$env:USERPROFILE\.gemini\config\plugins\codex"
+git clone https://github.com/joshtin2505/codex-plugin-agy.git "$env:USERPROFILE\.gemini\config\plugins\codex"
 ```
 
 ### Option 2: Install via `agy` CLI
 
 ```bash
-git clone https://github.com/<your-username>/codex-plugin-agy.git /tmp/codex-plugin-agy
+git clone https://github.com/joshtin2505/codex-plugin-agy.git /tmp/codex-plugin-agy
 agy plugin install /tmp/codex-plugin-agy
 ```
 
